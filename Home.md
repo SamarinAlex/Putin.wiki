@@ -6,6 +6,5 @@ https://www.youtube.com/watch?v=TbLOALhBVH8
 
 https://www.youtube.com/watch?v=pqTcHtSSfUE
 
-https://user-images.githubusercontent.com/102259538/165162163-8d5b876f-f96a-4fdb-a00a-2c9338992c8c.mp4
 
 
