@@ -17,3 +17,6 @@ https://www.youtube.com/watch?v=pqTcHtSSfUE
 
 
 ![image](https://github.com/SamarinAlex/Putin/assets/102259538/82545793-fc3d-4638-9296-42799cc8fca0)
+
+![image](https://github.com/SamarinAlex/Putin/assets/102259538/93a83bec-70c8-4968-be59-2c7960f2ef8d)
+
